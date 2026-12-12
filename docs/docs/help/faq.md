@@ -356,8 +356,8 @@ for active windows. This can be done by [applying the following custom CSS](#how
 }
 ```
 
-You also need to disable [the "Allow web apps to override a theme (titlebar) color"
-option](../user-guide/browser.md#allow-web-apps-to-dynamically-change-a-theme-color)
+You also need to disable [the "Allow web apps to override the theme (titlebar) color"
+option](../user-guide/browser.md#allow-web-apps-to-override-the-theme-titlebar-color)
 in the app browser settings to prevent conflicts with the applied styles.
 
 !!! tip
@@ -533,8 +533,8 @@ the correct permission to all files and directories inside the template director
 
 If the app browser looks like a normal Firefox, with tabs and the address bar displayed,
 this might be caused by your settings. Check if [show browser tabs and enable using
-multi-tabbed web apps](../user-guide/browser.md#show-browser-tabs-and-enable-using-multi-tabbed-web-apps)
-is enabled or [display the address bar](../user-guide/browser.md#changing-the-address-bar)
+multi-tabbed web apps](../user-guide/browser.md#enable-the-multi-tabbed-interface)
+is enabled or [display the address bar](../user-guide/browser.md#changing-the-address-bar-visibility)
 is set to always in the app browser settings. Disabling those options might fix your issue.
 
 If the relevant settings are disabled but the app browser still appears like a normal
@@ -638,14 +638,8 @@ sudo systemctl restart apparmor.service
 
 ### Why does the extension detect a wrong connector version on Windows?
 
-Because of [a known problem](https://github.com/filips123/PWAsForFirefox/issues/268),
-the installer might not detect an existing PWAsForFirefox installation and instead
-install a new version along the existing one.
-
-This problem most often happens if you have initially installed PWAsForFirefox to a
-per-user location, but kept the default installation options when installing updates,
-which installed a newer version separately to a global directory.
-
+In some cases, the installer might not detect an existing PWAsForFirefox installation
+and instead install a new version along the existing one.
 This might cause the extension to detect and use a wrong/old native connector, which
 might not contain all the latest features and fixes.
 
